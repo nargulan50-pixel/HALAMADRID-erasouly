@@ -1,0 +1,74 @@
+:root {
+    --madrid-white: #ffffff;
+    --madrid-blue: #00529f;
+    --madrid-gold: #f1c40f;
+    --bg: #f0f2f5;
+    --text: #1c1c1c;
+}
+
+.dark-mode {
+    --bg: #0a0a0c;
+    --text: #ffffff;
+    --madrid-blue: #1a73e8;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: 0.3s ease;
+}
+
+.cinzel {
+    font-family: 'Cinzel', serif;
+}
+
+.hero-madrid {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    border-bottom: 5px solid var(--madrid-gold);
+}
+
+.stats-card {
+    background: var(--madrid-blue);
+    color: white;
+    border-left: 4px solid var(--madrid-gold);
+}
+
+.match-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 82, 159, 0.1);
+    transition: all 0.3s ease;
+}
+
+.dark-mode .match-card {
+    background: rgba(30, 30, 35, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.match-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--madrid-gold);
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -9px;
+    top: 0;
+    width: 18px;
+    height: 18px;
+    background: var(--madrid-gold);
+    border: 3px solid var(--madrid-blue);
+    border-radius: 50%;
+}
+
+.ucl-badge {
+    background: linear-gradient(45deg, #f1c40f, #d4af37);
+    color: #000;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+}
